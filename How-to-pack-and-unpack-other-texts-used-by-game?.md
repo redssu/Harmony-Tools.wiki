@@ -1,8 +1,8 @@
-There are a dozen of texts in the game that are simply not dialogues, but regular texts appearing somewhere in the game.
+There are a lot of texts in the game that are simply not dialogues, but regular texts appearing somewhere in the game.
 
 Use the "STX" tool to edit them.
 
-You can see the example of that file in most of the SPC files in "/wrd_script" folder. They are the first ones appearing on the list - for example t01_000_001.stx in Trial_text_US.SPC. To open it, you just have to right-click on it, and select the "Unpack STX file". A ".TXT" file should appear.
+You can see the example of that files in most of the SPC files in ```/wrd_script``` folder. They are the first ones appearing on the list - for example ```t01_000_001.stx``` in ```Trial_text_US.SPC``` (in the Demo version of game). To open it, you just have to right-click on it, and select the "Unpack STX file". A .TXT file should appear after that.
 
 ![Content's of STX file](https://redssu.pl/harmony-tools-wiki/STX-File.png)
 
