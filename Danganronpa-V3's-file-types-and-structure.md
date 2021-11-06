@@ -48,42 +48,34 @@ Most likely, there is a .SRDV file with same name in the same folder. In fact - 
 
 **Guides**:
 
-- [How to replace in-game dialogues?](https://github.com/redssu/Harmony-Tools/wiki/How-to-replace-in-game-dialogues)
+- [How to replace in-game dialogues?](https://github.com/redssu/Harmony-Tools/wiki/How-to-replace-in-game-dialogues%3F)
 - [How to pack and unpack other texts used by game?](https://github.com/redssu/Harmony-Tools/wiki/How-to-pack-and-unpack-other-texts-used-by-game%3F)
 - [How to add new characters to fonts?](https://github.com/redssu/Harmony-Tools/wiki/How-to-add-new-characters-to-fonts%3F)
-
-
 
 ## DAT - Tables with data 
 
 .DAT files are split in two groups:
-
 - The mystery ones, that can be found in ```wrd_data``` folder - they aren't currently supported
+- The standard ones - Data Tables, that are in other folders. They can be unpacked using "DAT" tool, and they are converted to .CSV files, that can be opened by typical text editor or LibreOffice Calc/MSOffice Excel.
 
-- The standard ones - Data Tables, that are in other folders. They can be unpacked using "DAT" tool, and they are converted to .CSV files, that can be opened by typical text editor and LibreOffice Calc/MSOffice Excel.
-
-  They mostly contain informations that are used in minigames
+They mostly contain informations that are used in minigames
 
 **Guide**: 
 
-- How to edit minigames "passwords"?
-
-
+- [How to edit minigames "passwords"?](https://github.com/redssu/Harmony-Tools/wiki/How-to-edit-minigames-%22passwords%22%3F)
 
 ## WRD - Script files
 
-.WRD files are simply game "scripts" that tell the game what is going to happen and configure it respectively. They can be translated to pseudo-code using the "WRD" tool, but this tool isn't added to Harmony-Tools' context menu. It can be used only via command line and currently they can't be converted back to game's files.
+.WRD files are simply game "scripts" that tell the game what is going to happen and configure it respectively. They can be translated to pseudo-code using the "WRD" tool, but this tool isn't added to Harmony-Tools' context menu. It can be used only via command-line and currently they can't be converted back to game's scripts.
 
 **Guide**:
 
-- How to extract the game's scripts?
-
-
+- [How to extract the game's scripts?](https://github.com/redssu/Harmony-Tools/wiki/How-to-extract-the-game's-scripts%3F)
 
 ## SRD - Textures and 3D Models
 
-.SRD files contain textures and 3D models. They are often paired with .SRDV and .SRDI files with same name as main, .SRD file. As for writing this text, Harmony-Tools don't support exporting the models. 
+.SRD files contain textures and 3D models. They are often paired with .SRDV and .SRDI files with same name as main .SRD file. As for writing this text, Harmony-Tools don't support exporting the models. 
 
 **Guide**:
 
-- How to edit textures?
+- [How to edit textures?](https://github.com/redssu/Harmony-Tools/wiki/How-to-edit-textures%3F)
