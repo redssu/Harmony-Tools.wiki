@@ -15,15 +15,13 @@ The CPK files are used to compress and pack all game files into three main game 
 - ```partition_data_win_us.cpk```
 - ```partition_resident_win.cpk```
 
-They can be found in ```/data/win``` (or ```/data/win_demo```). What is quite handy is the fact that they don't need to be packed after making changes. The game loads the decompressed game files, if they are properly structured. 
+They can be found in ```/data/win``` (or ```/data/win_demo``` for demo version). What is quite handy is the fact that they don't need to be packed after making changes. The game loads the decompressed files, if they are properly structured. 
 
 What does it mean? Folders like ```boot```, ```game_resident``` or ```wrd_script``` (and other) should be located directly in the ```win``` or ```win_demo``` directory. This significantly speeds up the translation process.
 
 If you don't need to unpack one of the archives, and you still want to benefit from the fact that the game loads the decompressed files - you can just leave the archive packed and unpack only the ones you are modifying. The game continues to function normally even after mixing archives with unpacked files. 
 
-Harmony-Tools doesn't support unpacking CPK files, as there is already a separate tool that does this task. If you want to know how to unpack them, here's a guide for you: How to unpack CPK files?
-
-
+Harmony-Tools doesn't support unpacking CPK files, as there is already a separate tool that does this task. If you want to know how to unpack them, here's a guide for you: [How to unpack CPK files?](https://github.com/redssu/Harmony-Tools/wiki/How-to-unpack-CPK-files%3F)
 
 ## SPC - Files archivization
 
@@ -31,9 +29,7 @@ Harmony-Tools doesn't support unpacking CPK files, as there is already a separat
 
 **Guides**:
 
-- How to unpack and pack SPC files?
-
-
+- [How to unpack and pack SPC files?](https://github.com/redssu/Harmony-Tools/wiki/How-to-unpack-and-pack-SPC-files%3F)
 
 ## STX - Texts used by game and fonts
 
@@ -52,9 +48,9 @@ Most likely, there is a .SRDV file with same name in the same folder. In fact - 
 
 **Guides**:
 
-- How to replace in-game dialogues?
-- How to pack and unpack other texts used by game?
-- How to add new characters to fonts?
+- [How to replace in-game dialogues?](https://github.com/redssu/Harmony-Tools/wiki/How-to-replace-in-game-dialogues)
+- [How to pack and unpack other texts used by game?](https://github.com/redssu/Harmony-Tools/wiki/How-to-pack-and-unpack-other-texts-used-by-game%3F)
+- [How to add new characters to fonts?](https://github.com/redssu/Harmony-Tools/wiki/How-to-add-new-characters-to-fonts%3F)
 
 
 
