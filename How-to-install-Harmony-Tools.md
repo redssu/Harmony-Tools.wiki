@@ -22,7 +22,7 @@ If you would like to remove the context menu from your system, just follow the s
 
 If the system console didn't show any errors - everything is good and you can close it. You should see Harmony-Tools in the context menu as on screenshot below.
 
-![Harmony-Tools' Context Menu](https://redssu.pl/harmony-tools-wiki/Harmony-Tools-Context-Menu.png)
+![Harmony-Tools' Context Menu](https://redssu.pl/harmony-tools-wiki/Harmony-Tools-Context-Menu2.png)
 
 
 
