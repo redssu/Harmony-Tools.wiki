@@ -1,11 +1,9 @@
-# Danganronpa V3's file types and structure
-
-1. CPK - Main game archives
-2. SPC - Files archivization
-3. STX - Texts used by game
-4. DAT - Tables with data 
-5. WRD - Script files
-6. SRD - Textures and 3D Models
+1. [CPK - Main game archives](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#cpk---main-game-archives)
+2. [SPC - Files archivization](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#spc---files-archivization)
+3. [STX - Texts used by game and fonts](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#stx---texts-used-by-game-and-fonts)
+4. [DAT - Tables with data](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#dat---tables-with-data)
+5. [WRD - Script files](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#wrd---script-files)
+6. [SRD - Textures and 3D Models](https://github.com/redssu/Harmony-Tools/wiki/Danganronpa-V3's-file-types-and-structure#srd---textures-and-3d-models)
 
 
 
@@ -88,7 +86,7 @@ Most likely, there is a .SRDV file with same name in the same folder. In fact - 
 
 ## SRD - Textures and 3D Models
 
-.SRD files contain textures and 3D models. As for writing this text, Harmony-Tools don't support exporting the models. They are often paired with .SRDV and .SRDI files with same name as main, .SRD file.
+.SRD files contain textures and 3D models. They are often paired with .SRDV and .SRDI files with same name as main, .SRD file. As for writing this text, Harmony-Tools don't support exporting the models. 
 
 **Guide**:
 
