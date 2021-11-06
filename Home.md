@@ -1,10 +1,10 @@
-1. What are Harmony-Tools?
-2. What is currently supported?
-3. What Harmony-Tools can't do?
+1. [What are Harmony-Tools?](https://github.com/redssu/Harmony-Tools/wiki#what-are-harmony-tools)
+2. [What is currently supported?](https://github.com/redssu/Harmony-Tools/wiki#what-is-currently-supported)
+3. [What Harmony-Tools can't do?](https://github.com/redssu/Harmony-Tools/wiki#what-harmony-tools-cant-do)
 4. Danganronpa V3's file types and structure
 5. How to install
 6. How to use Harmony-Tools
-7. How to report bugs
+7. [How to report bugs](https://github.com/redssu/Harmony-Tools/wiki#how-to-report-bugs)
 
 
 # What are Harmony Tools?
