@@ -35,18 +35,18 @@ If you don't need to unpack one of the archives, and you still want to benefit f
 
 ## STX - Texts Used by Game and Fonts
 
-.STX files contain the texts used by the game, including dialogue between characters. There are two tools that handle this format. The first one (Dialogue tool), as its name says, is used to decompress only dialogues. The other one is just STX tool, which decompresses all STX files, including dialogues.
+.STX files contain the texts used by the game, including dialogue between characters. There are two commands that handle this format. The first one (Dialogue command), as its name says, is used to decompress only dialogues. The other one is just STX command, which decompresses all STX files, including dialogues.
 
 How do they differ? - you may ask.
 
-- STX tool just converts .STX file into .TXT file, printing in the output file only the texts that are contained in the .STX file
-- Dialogue tool, on the other hand, combines .STX file and .WRD file with the same name and produces the .JSON file as an output. This file contains the texts from the .STX file, but basing on the information from the .WRD file - it also prints out what character says the given line.
+- STX command just converts .STX file into .TXT file, printing in the output file only the texts that are contained in the .STX file
+- Dialogue command, on the other hand, combines .STX file and .WRD file with the same name and produces the .JSON file as an output. This file contains the texts from the .STX file, but basing on the information from the .WRD file - it also prints out what character says the given line.
 
-**Note:** There are files with the .STX extension, which have the same purpose as .SRD files and can't be decompressed using Dialogue or STX tool.
+**Note:** There are files with the .STX extension, which have the same purpose as .SRD files and can't be decompressed using Dialogue or STX command.
 
 How to tell if it's a hidden SRD archive?
 
-Most likely, there is an .SRDV file with the same name in the same folder. In fact, these are full-fledged .SRD files, but they contain additional data because these files contain fonts. There is a separate tool for handling fonts named - as you probably guessed - "Font".
+Most likely, there is an .SRDV file with the same name in the same folder. In fact, these are full-fledged .SRD files, but they contain additional data because these files contain fonts. There is a separate command for handling fonts named - as you probably guessed - "Font".
 
 **Guides:**
 
@@ -54,32 +54,27 @@ Most likely, there is an .SRDV file with the same name in the same folder. In fa
 - [How to pack and unpack other texts used by game?](https://github.com/redssu/Harmony-Tools/wiki/How-to-pack-and-unpack-other-texts-used-by-game%3F)
 - [How to add new characters to fonts?](https://github.com/redssu/Harmony-Tools/wiki/How-to-add-new-characters-to-fonts%3F)
 
+## DAT - Data Tables
 
+.DAT files are split into two groups:
+- The mystery ones, which can be found in the `wrd_data` folder, are currently not supported.
+- The standard ones are Data Tables that are in other folders. They can be unpacked using the "DAT" command and converted to .CSV files, which can be opened by a typical text editor or LibreOffice Calc/MSOffice Excel.
 
-## DAT - Tables with data 
-
-.DAT files are split in two groups:
-- The mystery ones, that can be found in ```wrd_data``` folder - they aren't currently supported
-- The standard ones - Data Tables, that are in other folders. They can be unpacked using "DAT" tool, and they are converted to .CSV files, that can be opened by typical text editor or LibreOffice Calc/MSOffice Excel.
-
-They mostly contain informations that are used in minigames
+These files mostly contain information used in minigames.
 
 **Guide**: 
+- [How to edit minigame "passwords"?](https://github.com/redssu/Harmony-Tools/wiki/How-to-edit-minigames-%22passwords%22%3F)
 
-- [How to edit minigames "passwords"?](https://github.com/redssu/Harmony-Tools/wiki/How-to-edit-minigames-%22passwords%22%3F)
+## WRD - Script Files
 
-## WRD - Script files
-
-.WRD files are simply game "scripts" that tell the game what is going to happen and configure it respectively. They can be translated to pseudo-code using the "WRD" tool, but this tool isn't added to Harmony-Tools' context menu. It can be used only via command-line and currently they can't be converted back to game's scripts.
+.WRD files are game "scripts" that determine what happens in the game and configure it accordingly. They can be translated to pseudo-code using the "WRD" command, but this command isn't included in Harmony-Tools' context menu. It can only be used via the command line, and currently, the files can't be converted back to the game's original scripts.
 
 **Guide**:
-
 - [How to extract the game's scripts?](https://github.com/redssu/Harmony-Tools/wiki/How-to-extract-the-game's-scripts%3F)
 
 ## SRD - Textures and 3D Models
 
-.SRD files contain textures and 3D models. They are often paired with .SRDV and .SRDI files with same name as main .SRD file. As for writing this text, Harmony-Tools don't support exporting the models. 
+.SRD files contain textures and 3D models, and are often paired with .SRDV and .SRDI files with the same name as the main .SRD file. As of writing this text, Harmony-Tools does not support exporting the models.
 
 **Guide**:
-
 - [How to edit textures?](https://github.com/redssu/Harmony-Tools/wiki/How-to-edit-textures%3F)
