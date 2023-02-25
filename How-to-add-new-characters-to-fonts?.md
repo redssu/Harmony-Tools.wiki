@@ -1,12 +1,12 @@
-As you could see in the "[How to replace in-game dialogues?](https://github.com/redssu/Harmony-Tools/wiki/How-to-replace-in-game-dialogues%3F)" guide, Danganronpa's fonts don't support special characters from all languages by default, but you can modify the fonts using one of the tools.
+As you could see in the "[How to replace in-game dialogues?](https://github.com/redssu/Harmony-Tools/wiki/How-to-replace-in-game-dialogues%3F)" guide, Danganronpa's fonts don't support special characters from all languages by default, but you can modify the fonts using one of the commands.
 
 In this guide, I'll show you how to add the letter "ą" (lowercase "a" with "Ogonek") to the font used in dialogues.
 
-So go to the ```data\win\game_resident``` folder and extract the ```game_resident_US.spc``` file using the "unpack SPC archive" option. In the folder created by the tool, at the very bottom you will find the ```v3_font00.stx``` and ```v3_font00.srdv``` files. These are the font files you want to edit.
+So go to the ```data\win\game_resident``` folder and extract the ```game_resident_US.spc``` file using the "Extract as .SPC archive" option. In the folder created by the tool, at the very bottom you will find the ```v3_font00.stx``` and ```v3_font00.srdv``` files. These are the font files you want to edit.
 
-Right-click on ```v3_font00.stx``` and select "Unpack font file". The tool will create a new directory with the ```.decompressed_font``` suffix. Open it.
+Right-click on ```v3_font00.stx``` and select "Extract as .STX Font file". The tool will create a new directory with the ```.STX.DECOMPRESSED``` suffix. Open it.
 
-**Important note**: Do not delete or modify the ```__font_info.json``` file. It contains important informations, without which the archive with fonts cannot be repacked back to it's original format.
+**Important note**: Do not delete or modify the ```__font_info.json``` file. It contains important informations, without them the archive with fonts cannot be repacked back to it's original format.
 
 Inside the folder you will find many, many files with the .BMP and .JSON extensions.
 
