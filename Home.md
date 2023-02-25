@@ -8,13 +8,13 @@
 
 # What are Harmony Tools?
 
-Harmony-Tools is a collection of tools designed to aid in the translation of the video game Danganronpa V3: Killing Harmony. They can unpack and pack different files used by the game and can be compared to [Liquid-S/Danganronpa-Another-Tool](https://github.com/Liquid-S/Danganronpa-Another-Tool).
+Harmony-Tools is a tool designed to aid in the translation of the video game Danganronpa V3: Killing Harmony. It can unpack and pack different files used by the game and can be compared to [Liquid-S/Danganronpa-Another-Tool](https://github.com/Liquid-S/Danganronpa-Another-Tool).
 
-All tools are non-interactive and can be used through your favorite terminal, such as Konsole, CMD, or PowerShell.
+All commands are pretty much non-interactive and can be used through your favorite terminal, such as Konsole, CMD, or PowerShell.
 
-Most people don't enjoy using the terminal, and that's completely understandable! It can be difficult to navigate and type commands quickly, so Harmony-Tools also have a graphical interface in the form of a context menu added to Microsoft Windows Explorer.
+Most people don't enjoy using the terminal, and that's completely understandable! It can be difficult to navigate and type commands quickly, so Harmony-Tools also has a graphical interface in the form of a context menu added to Microsoft Windows Explorer.
 
-**A very important notice**: Harmony-Tools do not have their own graphical interface. You cannot directly edit the game's files with them. Instead, you can use the tools to convert the game's files to known formats (for example, you can convert .SRD files to .PNG), but then you have to use a third-party program to edit the converted file. Afterward, you can convert it back to the format the game understands.
+**A very important notice**: Harmony-Tools does not have its own graphical interface. You cannot directly edit the game's files with it. Instead, you can use it to convert the game's files to known formats (for example, you can convert .SRD files to .PNG), but then you have to use a third-party program to edit the converted file. Afterward, you can convert it back to the format the game understands.
 
 Keeping that in mind, if you want to translate the game, you should have at least:
 - A graphic editor that supports transparency and .PNG, .BMP, and .TGA formats (e.g., [GIMP](https://www.gimp.org/))
