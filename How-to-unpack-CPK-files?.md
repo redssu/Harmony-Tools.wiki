@@ -1,11 +1,3 @@
-To easily unpack CPK files, you can use the [jpmac26](https://github.com/jpmac26)'s [fork of CriPakTools](https://github.com/jpmac26/CriPakTools/releases/). You can download them from linked Releases tab.
-
-After downloading and unpacking the tool to a folder, run the ```CriPakGui.exe``` program.
-
-Then select the "File" and "Open CPK" options from the top bar. The program will open a file selection window - select one of the .CPK files, then click "Extract Me!" at the top bar.
-
-The program will ask you for a second time to choose a location, but this time you have to pick a folder to which you want to extract the files. I personally prefer to extract these files to ```data/win``` in the game folder, and keep copies of the original .CPKs in a separate folder on the desktop.
-
-![CriPakTools Gui](https://redssu.pl/harmony-tools-wiki/CriPakTools.png)
+The 2.0.0 version of Harmony-Tools includes a special ```cpk``` command which can be used to extract files from .CPK files. After successfully installing the tool, you can right click on .CPK file and choose "Extract as .CPK file".
 
 And that's it.
