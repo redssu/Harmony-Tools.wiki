@@ -4,7 +4,7 @@ Data for mini-games is mainly stored in .DAT files.
 
 I'll show process of modifying the minigames on the example of one of the questions during "Brain Drive" minigame.
 
-Open the folder ```data\win\minigame\brain_drive```, then decompress the .SPC archive named ```brain_drive_US.SPC```. After decompressing it, you will find there a ```piece02_0.dat``` file somewhere in the middle of the newly created folder. Right-click on it, then point to "Harmony Tools", and then click the "Unpack DAT file" option.
+Open the folder ```data\win\minigame\brain_drive```, then decompress the .SPC archive named ```brain_drive_US.SPC```. After decompressing it, you will find there a ```piece02_0.dat``` file somewhere in the middle of the newly created folder. Right-click on it, then point to "Harmony Tools", and then click the "Extract as .DAT file" option.
 
 A new file will be created with the .CSV extension. Such a file can be opened with a text editor, Excel or LibreOffice Calc, the latter two will guarantee that the .CSV file will be properly encoded after saving it.
 
@@ -20,6 +20,6 @@ Column "A" should contain only two characters (including spaces). If the transla
 
 This file should be modified so that the number of text pieces corresponds with the data from the file ```piece02_0.dat```. The "C" column shows the horizontal position and the "D" column shows the vertical position.
 
-After replacing the pieces and saving the file - right-click on the .CSV file and select the "Pack this file to DAT file" option. Next, delete the original .CSV file and exit the folder, then compress it back to the .SPC archive.
+After replacing the pieces and saving the file - right-click on the .CSV file and select the "Pack .CSV file as .DAT file" option. Next, delete the original .CSV file and exit the folder, then compress it back to the .SPC archive.
 
 Congratulations! You just edited your first .DAT file!
