@@ -17,7 +17,7 @@ cd %userprofile%\Documents\Harmony-Tools
 Then you should register the context-menu using following command:
 
 ```bash
-Harmony-Tools.exe context-menu register
+HarmonyTools.exe context-menu register
 ``` 
 
 If you would like to remove the context menu from your system, just follow the steps above, but instead of typing the "register" command, type "unregister".
