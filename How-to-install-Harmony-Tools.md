@@ -1,4 +1,4 @@
-The latest release of Harmony-Tools can always be found in this repository, in the [Releases](https://github.com/redssu/Harmony-Tools/Releases) tab. If you want to download the pre-built binaries, click on the file named "Release-[VERSION NUMBER].zip". It should weigh approximately 100 MB. You can also download the Source code and build binaries yourself.
+The latest release of Harmony-Tools can always be found in this repository, in the [Releases](https://github.com/redssu/Harmony-Tools/releases) tab. If you want to download the pre-built binaries, click on the file named "Release-[VERSION NUMBER].zip". It should weigh approximately 100 MB. You can also download the Source code and build binaries yourself.
 
 ![Releases Tab](https://redssu.pl/harmony-tools-wiki/Releases-Tab.png)
 
